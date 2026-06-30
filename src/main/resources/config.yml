@@ -1,0 +1,75 @@
+# =====================================
+# ServerPlugin Configuration
+# =====================================
+
+economy:
+  death-penalty: 500          # Cost to leave bedrock chamber after death
+  kill-steal-percent: 15      # % of money stolen on kill
+  richest-reward: 1000        # Money given to Richest Man every 24 hours
+  richest-kill-steal: 50      # % of Richest Man's money stolen when killed
+
+titles:
+  king-assign-delay: 86400    # Seconds after game start to assign King (24h)
+  king-zombie-count: 10       # Number of zombie soldiers King can spawn
+  king-zombie-duration: 120   # Seconds before King's zombies despawn
+  strongest-min-killstreak: 5 # Min kill streak to become Strongest Man
+  richest-check-interval: 60  # Seconds between richest man checks
+
+kits:
+  basic:
+    price: 0
+    items:
+      - DIAMOND_HELMET
+      - DIAMOND_CHESTPLATE
+      - DIAMOND_LEGGINGS
+      - DIAMOND_BOOTS
+      - DIAMOND_SWORD
+      - DIAMOND_PICKAXE
+  warrior:
+    price: 500
+    items:
+      - NETHERITE_HELMET
+      - NETHERITE_CHESTPLATE
+      - NETHERITE_LEGGINGS
+      - NETHERITE_BOOTS
+      - NETHERITE_SWORD
+  archer:
+    price: 400
+    items:
+      - DIAMOND_HELMET
+      - DIAMOND_CHESTPLATE
+      - DIAMOND_LEGGINGS
+      - DIAMOND_BOOTS
+      - BOW
+      - ARROW
+  miner:
+    price: 300
+    items:
+      - IRON_HELMET
+      - IRON_CHESTPLATE
+      - IRON_LEGGINGS
+      - IRON_BOOTS
+      - DIAMOND_PICKAXE
+      - DIAMOND_SHOVEL
+      - DIAMOND_AXE
+  medic:
+    price: 350
+    items:
+      - GOLDEN_HELMET
+      - DIAMOND_CHESTPLATE
+      - DIAMOND_LEGGINGS
+      - GOLDEN_BOOTS
+      - SPLASH_POTION
+      - GOLDEN_APPLE
+
+world:
+  size: 5000                  # World border radius (5000x5000)
+
+chamber:
+  # Bedrock chamber relative offsets from a base location
+  size: 5
+
+abilities:
+  warden-cooldown: 60         # Seconds between Warden Blast uses
+  warden-knockback: 6         # Knockback strength
+  ghast-speed-multiplier: 2.0 # Speed multiplier for Richest Man's ghast

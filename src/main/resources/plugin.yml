@@ -1,0 +1,61 @@
+name: ServerPlugin
+version: 1.0.2
+main: com.serverPlugin.ServerPlugin
+api-version: 1.21.8
+description: Full server plugin with kits, titles, economy, trading, and more
+author: ServerPlugin
+
+commands:
+  kit:
+    description: Open the kit menu or claim a kit
+    usage: /kit [name]
+  shop:
+    description: Open the item shop
+    usage: /shop
+  sell:
+    description: Open the sell menu
+    usage: /sell
+  pay:
+    description: Send money to a player
+    usage: /pay <player> <amount>
+  bal:
+    description: Check your balance or view the leaderboard
+    usage: /bal [player|top]
+  trade:
+    description: Send a trade request
+    usage: /trade <player>
+  titles:
+    description: View current title holders
+    usage: /titles
+  map:
+    description: Get a player map
+    usage: /map
+  king:
+    description: Spawn zombie soldiers (King only)
+    usage: /king
+  richest:
+    description: Summon your happy ghast (Richest Man only)
+    usage: /richest
+  warden:
+    description: Warden blast ability (Strongest Man only)
+    usage: /warden
+  setspawnshop:
+    description: Set the spawn shop location
+    usage: /setspawnshop
+  reloadplugin:
+    description: Reload the plugin config
+    usage: /reloadplugin
+  escape:
+    description: Pay to escape the death chamber
+    usage: /escape
+  streaks:
+    description: View kill streak leaderboard
+    usage: /streaks
+
+permissions:
+  serverplugin.admin:
+    description: Admin permissions
+    default: op
+  serverplugin.player:
+    description: Player permissions
+    default: true
